@@ -1,19 +1,27 @@
-<h1 align="center">Hi there, I'm Xifan 👋</h1>
-<h4 align="center">AI Application Engineer · Backend & Data Systems</h4>
+<h1 align="center">Hi, I'm Xifan — AI Application Engineer</h1>
 
 <p align="center">
-  <b>Open to AI / Agent Engineering opportunities 🙌</b>
-</p>
-
-<p align="center">
-  <a href="https://github.com/xifanz42">
-    <img src="https://img.shields.io/badge/GitHub-xifanz42-181717?style=flat-square&logo=github" alt="GitHub">
-  </a>
+  <strong>Open to AI / Agent Engineering opportunities</strong>
+  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="16px" height="16px"/>
   <a href="mailto:xifan.zou.21@ucl.ac.uk">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email">
+    <img src="https://img.shields.io/badge/Get%20in%20touch-7ac1d5" alt="Get in touch">
   </a>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white">
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat&logo=sqlalchemy&logoColor=white">
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white">
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white">
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white">
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white">
+  <img src="https://img.shields.io/badge/Ollama-FFFFFF?style=flat&logo=ollama&logoColor=black">
+</p>
 <p align="center">
   <a href="#english">English</a> ·
   <a href="#chinese">中文版</a>
@@ -26,9 +34,9 @@
 
 I’ve found that my strength is not being defined by a single technology, but by how I approach unfamiliar problems:
 
-<h4 align="center">
+<h3 align="center">
   <b>Decompose → Learn → Design → Build</b>
-</h4>
+</h3>
 
 > Break the problem down, acquire whatever skills are needed, design the right structure, and build it.
 
@@ -40,18 +48,10 @@ This is the pattern I’ve followed across data, NLP, backend systems, and AI ap
 | **Currently Building** | **[NL2SQL Agent](https://github.com/xifanz42/nl2sql_agent):** Upgrading it with better memory, agent design, LLM-as-a-Judge, etc.<br>**Personal Portfolio:** A place to store all my crafts. |
 | **Recent Experience** | **Technology Co-founder:** Built a B2B Sales Leads SaaS platform from **0 → 1**. |
 | **Beyond Code** | 🎙️ Podcasting · 🐈 Cats · 🪴 Plants · 🏛️ Civilization VI |
-  
----
 
-<h2 align="center">What I Build With</h2>
-
-| Category |  |
-| :---- | :---- |
-| **AI / Agent** | ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat\&logo=langchain\&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat\&logo=huggingface\&logoColor=black) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat\&logo=openai\&logoColor=white) ![Dify](https://img.shields.io/badge/Dify-1677FF?style=flat\&logo=dify\&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-FFFFFF?style=flat\&logo=ollama\&logoColor=black) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat\&logo=pytorch\&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat\&logo=scikitlearn\&logoColor=white) |
-| **Backend & Data** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat\&logo=python\&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat\&logo=fastapi\&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat\&logo=flask\&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat\&logo=postgresql\&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat\&logo=sqlalchemy\&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat\&logo=supabase\&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat\&logo=pandas\&logoColor=white)            |
-| **Infrastructure & Tools** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat\&logo=docker\&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat\&logo=git\&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat\&logo=typescript\&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat\&logo=cloudflare\&logoColor=white)|
 
 ---
+
 
 <a id="chinese"></a>
 
@@ -59,9 +59,9 @@ This is the pattern I’ve followed across data, NLP, backend systems, and AI ap
 
 在将近10年的人生探索中，我发现自己真正擅长的并不是某一项特定技术，而是**面对陌生问题时，找到解决它的方法**：
 
-<h4 align="center">
+<h3 align="center">
   <b>拆解 → 学习 → 设计 → 构建</b>
-</h4>
+</h3>
 
 > 理解底层逻辑，把复杂问题拆解出来，补齐解决它所需要的知识和技能，设计合适的系统结构，然后真正把它做出来。
 
