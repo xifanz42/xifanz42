@@ -63,25 +63,25 @@ Here's an Easter egg everybody should enjoy!*
     </td>
     <td align="center" width="33%" valign="top">
       <b>😴 Sleeping Mode</b>
-      <img src="./images/august_sleeping%20mode.JPG" alt="Sleeping Mode" width="100%" />
+      <img src="./images/august_sleeping%20mode.jpg" alt="Sleeping Mode" width="100%" />
     </td>
     <td align="center" width="33%" valign="top">
       <b>🥺 Cute Mode</b>
-      <img src="./images/august_cute%20mode.JPG" alt="Cute Mode" width="100%" />
+      <img src="./images/august_cute%20mode.jpg" alt="Cute Mode" width="100%" />
     </td>
   </tr>
   <tr>
     <td align="center" width="33%" valign="top">
       <b>🐶 Dog Mode</b>
-      <img src="./images/august_dog%20mode.JPG" alt="Dog Mode" width="100%" />
+      <img src="./images/august_dog%20mode.jpg" alt="Dog Mode" width="100%" />
     </td>
     <td align="center" width="33%" valign="top">
       <b>🐯 Tigger Mode</b>
-      <img src="./images/august_tigger%20mode.JPG" alt="Tigger Mode" width="100%" />
+      <img src="./images/august_tigger%20mode.jpg" alt="Tigger Mode" width="100%" />
     </td>
     <td align="center" width="33%" valign="top">
       <b>😈 Venom Mode</b>
-      <img src="./images/august_venom%20mode.JPG" alt="Venom Mode" width="100%" />
+      <img src="./images/august_venom%20mode.jpg" alt="Venom Mode" width="100%" />
     </td>
   </tr>
 </table>
