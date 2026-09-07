@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Xifan — AI Application Engineer</h1>
+<h1 align="center">Hi, I'm Xifan — Agent Engineer</h1>
 
 <p align="center">
   <strong>Open to AI / Agent Engineering opportunities</strong>
@@ -41,13 +41,13 @@ I’ve found that my strength is not being defined by a single technology, but b
 > Break the problem down, acquire whatever skills are needed, design the right structure, and build it.
 
 
-This is the pattern I’ve followed across data, NLP, backend systems, and AI applications. As a result, I see myself more as a **cross-domain problem solver who uses technology to build things.**
+This is the pattern I’ve followed across data, NLP, backend systems, and AI applications. As a result, I see myself more as a **cross-domain problem solver who uses technology to build things** — and these days, that pattern is anchored on **LLM Agent engineering**: the [NL2SQL Agent](https://github.com/xifanz42/nl2sql_agent) is where it currently lives.
 
 | Tags | Highlights |
 | :--- | :--- |
-| **Currently Building** | **[NL2SQL Agent](https://github.com/xifanz42/nl2sql_agent):** Upgrading it with better memory, agent design, LLM-as-a-Judge, etc.<br>**Personal Portfolio:** A place to store all my crafts. |
+| **Currently Building** | **[NL2SQL Agent](https://github.com/xifanz42/nl2sql_agent)**: Project reboot in progress — putting the harness engineering I've been learning into practice.<br>**Personal Portfolio:** A place to store all my crafts. |
 | **Recent Experience** | **Technology Co-founder:** Built a B2B Sales Leads SaaS platform from **0 → 1**. |
-| **Beyond Code** | 🎙️ Podcasting · 🐈 Cats · 🪴 Plants · 🏛️ Civilization VI |
+| **Beyond Code** | 🎙️ Podcasting · 🐈 Cats · 🪴 Plants · 🏛️ Civ VI · 🎲 Board & Video Games |
 
 
 ---
@@ -65,18 +65,18 @@ This is the pattern I’ve followed across data, NLP, backend systems, and AI ap
 
 > 理解底层逻辑，把复杂问题拆解出来，补齐解决它所需要的知识和技能，设计合适的系统结构，然后真正把它做出来。
 
-这是我一路从数据、NLP，到后端系统和AI应用开发中，持续存在的底层行为逻辑。所以，比起用某一种技术来定义自己，我更愿意把自己看作一个**跨领域的问题解决者，用技术把想法真正做出来。**
+这是我一路从数据、NLP、到后端系统和AI应用开发中，持续存在的底层行为逻辑。所以，比起用某一种技术来定义自己，我更愿意把自己看作一个**跨领域的问题解决者，用技术把想法真正做出来**——而最近，这条主线落在 **LLM Agent 工程**上：[NL2SQL Agent](https://github.com/xifanz42/nl2sql_agent) 就是它现在的载体。
 
 | 方向 |  Highlights |
 | :--- | :----- |
-| **最近在做** | **[NL2SQL Agent](https://github.com/xifanz42/nl2sql_agent):** 持续完善记忆能力、更好的Agent设计、LLM-as-a-Judge等功能。<br>**个人作品集：** 一个用来存放各种作品的地方。 |
-| **近期经历** | **技术合伙人：** 从 **0 → 1** 构建 B2B Sales Leads SaaS 平台台 |
-| **代码之外** | 🎙️做播客 · 🐈‍⬛铲屎 · 🪴养绿植 · 🏛️文明6 |
+| **最近在做** | **[NL2SQL Agent](https://github.com/xifanz42/nl2sql_agent)**：项目重启中，用来实践学到的harness engineering相关内容。<br>**个人作品集：** 一个用来存放各种作品的地方。 |
+| **近期经历** | **技术合伙人：** 从 **0 → 1** 构建 B2B Sales Leads SaaS 平台 |
+| **代码之外** | 🎙️ 做播客 · 🐈‍⬛ 铲屎 · 🪴 养绿植 · 🏛️ 文明6 · 🎲 桌游 & 主机游戏 |
 
 
 ---
 
-*Congrats, you reached to the end! 
+*Congrats, you reached the end! 
 Here's an Easter egg everybody should enjoy!*
 
 <details>
