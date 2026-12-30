@@ -3,7 +3,7 @@
 <p align="center">
   <strong>Open to data product / analytics engineering opportunities</strong>
   <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="16px" height="16px"/>
-  <a href="mailto:xifan.zou.21@ucl.ac.uk">
+  <a href="mailto:xifan.zou@outlook.com">
     <img src="https://img.shields.io/badge/Get%20in%20touch-7ac1d5" alt="Get in touch">
   </a>
 </p>
